@@ -6,3 +6,6 @@
 * Create new repo
 * Create new wiki
 * Submit URL to Mr. Hoel
+
+## April 28, 2020
+### Today all that was done was the base code was examined, and added into me ide.
